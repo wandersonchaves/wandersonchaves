@@ -1,8 +1,8 @@
 # Wanderson Chaves
 
-**Senior Backend Engineer** · Node.js · TypeScript · Python · AWS · Payments (Pix)
+**Backend Engineer** · Node.js · TypeScript · Python · AWS · Payments (Pix)
 
-Teresina, Brazil. Open to remote roles (contractor or EOR), and to hybrid or on-site roles in Curitiba, Brasília or Belo Horizonte.
+Teresina, Brazil. Looking for senior backend roles: remote (contractor or EOR), or hybrid and on-site in Curitiba, Brasília or Belo Horizonte.
 
 [LinkedIn](https://linkedin.com/in/wandersonchaves) · [Email](mailto:wandersonchavesbr14@gmail.com)
 
@@ -17,7 +17,7 @@ I use AI coding tools every day, and I let tests and code review decide what shi
 - **Independent projects (Feb 2026 to now):** I build and run software for real users. A Pix payments platform for a church youth camp (102 participants, R$ 6.5k received by Oct 2026) and a multi-tenant member-management platform for a church with 700+ members and 12+ ministries.
 - **SimWorx, client Petrobras (Jul 2023 to Aug 2026):** upgraded 3 of 4 legacy Django applications to Python 3.12 and Django 4.2. Cut a Jenkins deploy from about 22 to about 10 minutes (~55%) by moving large media files to Amazon S3. Contributed to moving the well-calculation queue from RabbitMQ to Amazon SQS. In Java/Spring Boot, added server-side pagination driven by user parameters, enabling optimized queries across 1,000+ wells. Promoted from level I to level III.
 - **General Shopping (Dec 2024 to Jun 2025, contract):** Pix, BolePix and boleto payment microservices with NestJS, Prisma and PostgreSQL on the Celcoin APIs. Automated split payments, and webhook ingestion with Redis idempotency so a retried confirmation is not processed twice.
-- **Hero99 (Aug 2022 to Mar 2023, contract):** multi-tenant NestJS and MongoDB backend for customer-facing chatbots on Google Cloud, with Dialogflow, React Flow and Cloud Functions.
+- **Hero99 (Aug 2022 to Mar 2023, contract):** Node.js and MongoDB backend for customer-facing chatbots on Google Cloud, with Dialogflow, React Flow and Cloud Functions.
 
 ## Projects
 
@@ -38,4 +38,4 @@ I use AI coding tools every day, and I let tests and code review decide what shi
 
 ## Languages
 
-Portuguese (native). English: upper-intermediate (B2).
+Portuguese (native). English: upper-intermediate. Strong technical reading and writing; speaking improving.
