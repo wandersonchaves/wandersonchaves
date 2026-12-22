@@ -25,6 +25,7 @@ Tests and code review decide what ships.
 | --- | --- |
 | [power-camp-registrations](https://github.com/wandersonchaves/power-camp-registrations) | Event sign-up and payments, built in Feb 2026: Efí Pix, webhooks stored before processing, reconciliation against the Efí API, an installments ledger. Next.js, Prisma, PostgreSQL, Jest, Playwright, GitHub Actions. |
 | [auth-edge](https://github.com/wandersonchaves/auth-edge) | Serverless authentication on AWS: Cognito, a Lambda authorizer with JWKS caching and group-based access, API Gateway, DynamoDB audit log, Terraform. Tested with Vitest. |
+| [junglegaming-backend-challenge](https://github.com/wandersonchaves/junglegaming-backend-challenge) | Take-home challenge: a wager ledger (BET, WIN, LOSS, REFUND, ROLLBACK) fed by SQS that stays correct with duplicate and out-of-order messages and several instances running. NestJS, MikroORM, PostgreSQL, LocalStack, integration tests with three app processes and a load test. |
 | Next Church (private) | Multi-tenant member-management platform I built from Mar 2026, in use by a church. WhatsApp messages through a rate-limited queue. Next.js, PostgreSQL, Clerk. |
 
 ## Stack
